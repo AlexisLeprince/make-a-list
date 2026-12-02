@@ -79,6 +79,73 @@
   font-weight: 700;
 }
 
+.menuContent {
+  padding-top: 16px;
+  color: #475569;
+}
+
+.listItems {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.listItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.listName,
+.deleteButton,
+.createButton {
+  min-height: 40px;
+  border: 1px solid #dbe2ef;
+  border-radius: 5px;
+  background: white;
+  color: #1e293b;
+  cursor: pointer;
+  font: inherit;
+}
+
+.listName {
+  flex: 1;
+  padding: 8px 10px;
+  text-align: left;
+}
+
+.listName:hover,
+.listName:focus-visible,
+.activeList {
+  border-color: #8785a2;
+  background: #f1f0f7;
+}
+
+.deleteButton,
+.createButton {
+  padding: 8px 10px;
+}
+
+.deleteButton {
+  color: #b42318;
+}
+
+.deleteButton:hover,
+.deleteButton:focus-visible {
+  background: #fff1f0;
+}
+
+.createButton {
+  margin-top: 12px;
+}
+
+.createButton:hover,
+.createButton:focus-visible {
+  background: #f1f0f7;
+}
+
 .closing {
   animation: slideOut 250ms ease-in both;
 }
