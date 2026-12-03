@@ -1,0 +1,186 @@
+.container {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  z-index: 20;
+}
+
+.menuButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  padding: 8px;
+  border: 0;
+  border-radius: 5px;
+  background: white;
+  color: #88879a;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 18%);
+  cursor: pointer;
+  transition:
+    color 150ms ease,
+    background-color 150ms ease;
+}
+
+.connected {
+  color: #2563eb;
+}
+
+.menuButton:hover,
+.menuButton:focus-visible {
+  background-color: #eef2ff;
+}
+
+.menuButton svg {
+  width: 100%;
+  height: 100%;
+}
+
+.menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  width: min(280px, calc(100vw - 30px));
+  padding: 18px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  background: white;
+  box-shadow: 0 8px 24px rgb(15 23 42 / 16%);
+}
+
+.menu h2 {
+  margin: 0 0 14px;
+  color: #1e293b;
+  font-size: 1rem;
+}
+
+.actions,
+.form,
+.account {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form label {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  color: #475569;
+  font-size: 0.875rem;
+}
+
+.form input {
+  width: 100%;
+  min-height: 38px;
+  padding: 8px 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+  color: #1e293b;
+  font: inherit;
+}
+
+.form input:focus-visible {
+  border-color: #2563eb;
+  outline: 2px solid #2563eb;
+  outline-offset: 1px;
+}
+
+.actionButton,
+.secondaryButton,
+.googleButton,
+.textButton {
+  min-height: 38px;
+  padding: 8px 12px;
+  border-radius: 5px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.actionButton {
+  border: 1px solid #2563eb;
+  background: #2563eb;
+  color: white;
+}
+
+.actionButton:hover:not(:disabled),
+.actionButton:focus-visible {
+  background: #1d4ed8;
+}
+
+.actionButton:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.secondaryButton {
+  border: 1px solid #cbd5e1;
+  background: white;
+  color: #334155;
+}
+
+.secondaryButton:hover,
+.secondaryButton:focus-visible {
+  background: #f8fafc;
+}
+
+.googleButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: 1px solid #cbd5e1;
+  background: white;
+  color: #334155;
+}
+
+.googleButton:hover:not(:disabled),
+.googleButton:focus-visible {
+  background: #f8fafc;
+}
+
+.googleButton:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.googleButton svg {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 auto;
+}
+
+.textButton {
+  align-self: center;
+  min-height: auto;
+  padding: 2px;
+  border: 0;
+  background: transparent;
+  color: #2563eb;
+  font-size: 0.875rem;
+}
+
+.textButton:hover,
+.textButton:focus-visible {
+  text-decoration: underline;
+}
+
+.userEmail {
+  margin: 0;
+  overflow-wrap: anywhere;
+  color: #475569;
+}
+
+.error {
+  margin: 0;
+  color: #b91c1c;
+  font-size: 0.875rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .menuButton {
+    transition: none;
+  }
+}
